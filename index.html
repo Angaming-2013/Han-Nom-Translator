@@ -228,7 +228,6 @@ main {
   </section>
 
   <div class="action-row">
-    <button class="primary-button" id="translateButton" type="button">Dịch sang Chữ Nôm</button>
     <button class="secondary-button" id="clearButton" type="button">Xóa văn bản</button>
   </div>
   <p id="status" role="status">Đang tải dữ liệu...</p>
@@ -646,7 +645,6 @@ function updateDirectionUI() {
   $("inputHeading").textContent = reverse ? "Văn bản Chữ Nôm" : "Văn bản Quốc ngữ";
   $("outputHeading").textContent = reverse ? "Kết quả Quốc ngữ" : "Kết quả Chữ Nôm";
   $("input").placeholder = reverse ? "Nhập hoặc dán văn bản Chữ Nôm..." : "Nhập hoặc dán văn bản Quốc ngữ...";
-  $("translateButton").textContent = reverse ? "Dịch sang Quốc ngữ" : "Dịch sang Chữ Nôm";
   $("frequencyOption").hidden = false;
   $("status").className = "";
 }
@@ -700,7 +698,6 @@ function swapDirection() {
 }
 
 $("swapDirection").addEventListener("click", swapDirection);
-$("translateButton").addEventListener("click", runTranslation);
 $("input").addEventListener("input", () => {
   if (!loaded) return;
   clearTimeout(window.translationTimer);
